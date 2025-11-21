@@ -1,0 +1,5 @@
+C:\Users\z003j5jv.AD001\source\repos\QTest\QTest\bin\Debug\netcoreapp1.1\QTest.deps.json
+C:\Users\z003j5jv.AD001\source\repos\QTest\QTest\bin\Debug\netcoreapp1.1\QTest.runtimeconfig.json
+C:\Users\z003j5jv.AD001\source\repos\QTest\QTest\bin\Debug\netcoreapp1.1\QTest.runtimeconfig.dev.json
+C:\Users\z003j5jv.AD001\source\repos\QTest\QTest\obj\Debug\netcoreapp1.1\QTest.csprojAssemblyReference.cache
+C:\Users\z003j5jv.AD001\source\repos\QTest\QTest\obj\Debug\netcoreapp1.1\QTest.csproj.CoreCompileInputs.cache

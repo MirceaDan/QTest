@@ -1,0 +1,110 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v2.2",
+    "signature": "e07aa6e543dca835796cf0d05ff2e651474939be"
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v2.2": {
+      "QTest/1.0.0": {
+        "dependencies": {
+          "Microsoft.Quantum.Canon": "0.5.1904.1302",
+          "Microsoft.Quantum.Development.Kit": "0.5.1904.1302"
+        },
+        "runtime": {
+          "QTest.dll": {}
+        }
+      },
+      "Microsoft.Quantum.Canon/0.5.1904.1302": {
+        "dependencies": {
+          "Microsoft.Quantum.Development.Kit": "0.5.1904.1302"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Quantum.Canon.dll": {
+            "assemblyVersion": "0.5.1904.1302",
+            "fileVersion": "0.5.1904.1302"
+          }
+        }
+      },
+      "Microsoft.Quantum.Development.Kit/0.5.1904.1302": {
+        "dependencies": {
+          "Microsoft.Quantum.Simulators": "0.5.1904.1302"
+        }
+      },
+      "Microsoft.Quantum.Simulators/0.5.1904.1302": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Quantum.Primitives.dll": {
+            "assemblyVersion": "0.5.1904.1302",
+            "fileVersion": "0.5.1904.1302"
+          },
+          "lib/netstandard2.0/Microsoft.Quantum.Simulation.Common.dll": {
+            "assemblyVersion": "0.5.1904.1302",
+            "fileVersion": "0.5.1904.1302"
+          },
+          "lib/netstandard2.0/Microsoft.Quantum.Simulation.Core.dll": {
+            "assemblyVersion": "0.5.1904.1302",
+            "fileVersion": "0.5.1904.1302"
+          },
+          "lib/netstandard2.0/Microsoft.Quantum.Simulation.QCTraceSimulatorRuntime.dll": {
+            "assemblyVersion": "0.5.1904.1302",
+            "fileVersion": "0.5.1904.1302"
+          },
+          "lib/netstandard2.0/Microsoft.Quantum.Simulators.dll": {
+            "assemblyVersion": "0.5.1904.1302",
+            "fileVersion": "0.5.1904.1302"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/native/Microsoft.Quantum.Simulator.Runtime.dll": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/Microsoft.Quantum.Simulator.Runtime.dll": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/Microsoft.Quantum.Simulator.Runtime.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/vcomp140.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "14.11.25325.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QTest/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Quantum.Canon/0.5.1904.1302": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZW+ZWIoPL0L9D7WpxHRe4GGOfo80G10odUAt6zyAVXEr39QNF7nzA+u5WFt13reJkQvwKL07wXscKZQ7lGGlSQ==",
+      "path": "microsoft.quantum.canon/0.5.1904.1302",
+      "hashPath": "microsoft.quantum.canon.0.5.1904.1302.nupkg.sha512"
+    },
+    "Microsoft.Quantum.Development.Kit/0.5.1904.1302": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rGRJoB+85G5e16975B5XBzfzaIZemjtUQE9pOejTZCvSvdeksR3ZMyZv4/05Elm4N8EqVCzccgsfVKbq0dbtOw==",
+      "path": "microsoft.quantum.development.kit/0.5.1904.1302",
+      "hashPath": "microsoft.quantum.development.kit.0.5.1904.1302.nupkg.sha512"
+    },
+    "Microsoft.Quantum.Simulators/0.5.1904.1302": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/jERTkgRwqfxdwLY2+ppmqcfjXPxTOFoWnbVmpv3u9qhHpFRhCKJoN3PvBfrE5oZS4u1ql04O60nitegbdx8ug==",
+      "path": "microsoft.quantum.simulators/0.5.1904.1302",
+      "hashPath": "microsoft.quantum.simulators.0.5.1904.1302.nupkg.sha512"
+    }
+  }
+}
